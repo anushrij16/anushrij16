@@ -172,13 +172,18 @@ Share of GitHub-reported language bytes across the active directory.
 ## Contribution Streak
 
 <!-- BEGIN: streak -->
-Verified streak totals are currently unavailable. [View the contribution calendar](https://github.com/anushrij16#year-list-container).
+Current streak **3 days** · Longest in the calendar **3 days** · As of 2026-12-07.
+
+[View the contribution calendar](https://github.com/anushrij16#year-list-container).
 <!-- END: streak -->
 
 ## Contribution Snake
 
 <!-- BEGIN: snake -->
-The animation will appear after the first successful contribution refresh.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contribution-snake-dark.svg">
+  <img src="assets/contribution-snake-light.svg" alt="Animated GitHub contribution calendar">
+</picture>
 <!-- END: snake -->
 
 ## Current Learning and Development Interests
