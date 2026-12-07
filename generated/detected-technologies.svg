@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 62" role="img" aria-labelledby="title" font-family="system-ui, sans-serif" font-size="13">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 64" role="img" aria-labelledby="title" font-family="system-ui, sans-serif" font-size="13">
 <title id="title">Detected technology badges</title>
-<rect x="0" y="0" width="78" height="28" rx="6" fill="#1B5C92"/><path d="m9 14 4-4 4 4-4 4z" fill="#fff"/><text x="22" y="18" fill="#fff">Docker</text>
-<rect x="86" y="0" width="86" height="28" rx="6" fill="#136956"/><path d="m95 14 4-4 4 4-4 4z" fill="#fff"/><text x="108" y="18" fill="#fff">FastAPI</text>
-<rect x="180" y="0" width="70" height="28" rx="6" fill="#3D4357"/><path d="m189 14 4-4 4 4-4 4z" fill="#fff"/><text x="202" y="18" fill="#fff">Flask</text>
-<rect x="258" y="0" width="142" height="28" rx="6" fill="#31548F"/><path d="m267 14 4-4 4 4-4 4z" fill="#fff"/><text x="280" y="18" fill="#fff">GitHub Actions</text>
-<rect x="408" y="0" width="78" height="28" rx="6" fill="#394B9A"/><path d="m417 14 4-4 4 4-4 4z" fill="#fff"/><text x="430" y="18" fill="#fff">OpenCV</text>
-<rect x="494" y="0" width="110" height="28" rx="6" fill="#304F99"/><path d="m503 14 4-4 4 4-4 4z" fill="#fff"/><text x="516" y="18" fill="#fff">PowerShell</text>
-<rect x="0" y="34" width="78" height="28" rx="6" fill="#235A80"/><path d="m9 48 4-4 4 4-4 4z" fill="#fff"/><text x="22" y="52" fill="#fff">pytest</text>
-<rect x="86" y="34" width="126" height="28" rx="6" fill="#12617A"/><path d="m95 48 4-4 4 4-4 4z" fill="#fff"/><text x="108" y="52" fill="#fff">React Native</text>
-<rect x="220" y="34" width="110" height="28" rx="6" fill="#24578A"/><path d="m229 48 4-4 4 4-4 4z" fill="#fff"/><text x="242" y="52" fill="#fff">TypeScript</text>
+<rect x="0" y="1" width="78" height="28" rx="8" fill="#f3ecfe" stroke="#c8b6f2"/><path d="m9 15 4-4 4 4-4 4z" fill="#8b74d8"/><text x="22" y="19" fill="#4a3a78" font-weight="600">Docker</text>
+<rect x="86" y="1" width="86" height="28" rx="8" fill="#fdf0f5" stroke="#f0c2d4"/><path d="m95 15 4-4 4 4-4 4z" fill="#d97c98"/><text x="108" y="19" fill="#7d3651" font-weight="600">FastAPI</text>
+<rect x="180" y="1" width="70" height="28" rx="8" fill="#ecf8f3" stroke="#b5e2cf"/><path d="m189 15 4-4 4 4-4 4z" fill="#5ea892"/><text x="202" y="19" fill="#296150" font-weight="600">Flask</text>
+<rect x="258" y="1" width="142" height="28" rx="8" fill="#fff5ec" stroke="#f2c8a7"/><path d="m267 15 4-4 4 4-4 4z" fill="#d4885c"/><text x="280" y="19" fill="#7b4828" font-weight="600">GitHub Actions</text>
+<rect x="408" y="1" width="78" height="28" rx="8" fill="#f3ecfe" stroke="#c8b6f2"/><path d="m417 15 4-4 4 4-4 4z" fill="#8b74d8"/><text x="430" y="19" fill="#4a3a78" font-weight="600">OpenCV</text>
+<rect x="494" y="1" width="110" height="28" rx="8" fill="#fdf0f5" stroke="#f0c2d4"/><path d="m503 15 4-4 4 4-4 4z" fill="#d97c98"/><text x="516" y="19" fill="#7d3651" font-weight="600">PowerShell</text>
+<rect x="0" y="35" width="78" height="28" rx="8" fill="#ecf8f3" stroke="#b5e2cf"/><path d="m9 49 4-4 4 4-4 4z" fill="#5ea892"/><text x="22" y="53" fill="#296150" font-weight="600">pytest</text>
+<rect x="86" y="35" width="126" height="28" rx="8" fill="#fff5ec" stroke="#f2c8a7"/><path d="m95 49 4-4 4 4-4 4z" fill="#d4885c"/><text x="108" y="53" fill="#7b4828" font-weight="600">React Native</text>
+<rect x="220" y="35" width="110" height="28" rx="8" fill="#f3ecfe" stroke="#c8b6f2"/><path d="m229 49 4-4 4 4-4 4z" fill="#8b74d8"/><text x="242" y="53" fill="#4a3a78" font-weight="600">TypeScript</text>
 </svg>

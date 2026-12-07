@@ -10,8 +10,8 @@ from render_snapshot import ROOT, config, fill_markers, snake_section, streak_se
 from update_profile import atomic_write, validate_profile
 
 PALETTES = {
-    "light": ("#f6f8ff", "#394879", "#54249e", ("#e4e9f7", "#bdcaff", "#8a9ef8", "#5f6edb", "#4148a8")),
-    "dark": ("#10182f", "#b1bfdc", "#75f4ff", ("#212d4d", "#293e75", "#4056a9", "#6976df", "#b393ff")),
+    "light": ("#fdf8fb", "#4a3a6b", "#c586a5", ("#efe9f7", "#e6d8fa", "#d4bdf6", "#b698eb", "#9172d9")),
+    "dark": ("#1c1628", "#e5ddf5", "#f4b2c7", ("#2b233d", "#3d3157", "#5a4980", "#8b74bd", "#c5b3ff")),
 }
 
 

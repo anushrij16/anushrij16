@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="140" height="36" viewBox="0 0 140 36" role="img" aria-label="LinkedIn">
-  <rect x="1" y="1" width="138" height="34" rx="9" fill="#12234a" stroke="#5eddf3"/>
-  <rect x="12" y="9" width="18" height="18" rx="3" fill="#5eddf3"/>
-  <text x="15" y="23" fill="#12234a" font-family="Arial,sans-serif" font-size="13" font-weight="700">in</text>
-  <text x="40" y="23" fill="#fff" font-family="Arial,sans-serif" font-size="15" font-weight="700">LinkedIn</text>
+  <rect x="1" y="1" width="138" height="34" rx="10" fill="#f3ecfe" stroke="#c8b6f2" stroke-width="1.5" />
+  <rect x="12" y="9" width="18" height="18" rx="4" fill="#8b74d8" />
+  <text x="15.5" y="22.5" fill="#ffffff" font-family="Arial, sans-serif" font-size="12" font-weight="700">in</text>
+  <text x="40" y="23" fill="#2b2438" font-family="system-ui, -apple-system, Arial, sans-serif" font-size="14" font-weight="700">LinkedIn</text>
 </svg>

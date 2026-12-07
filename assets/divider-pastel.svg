@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 18" width="960" height="18" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="pastelLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e9b5c8" stop-opacity="0" />
+      <stop offset="25%" stop-color="#e5a9c0" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#b5a3ef" stop-opacity="0.95" />
+      <stop offset="75%" stop-color="#9ad8c4" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#9ad8c4" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <line x1="20" y1="9" x2="940" y2="9" stroke="url(#pastelLine)" stroke-width="1.5" />
+  <polygon points="480,3 488,9 480,15 472,9" fill="#fdf8fb" stroke="#b5a3ef" stroke-width="1.4" />
+  <circle cx="480" cy="9" r="2" fill="#e598b2" />
+</svg>

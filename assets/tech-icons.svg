@@ -1,18 +1,27 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="178" height="40" viewBox="0 0 178 40" role="img" aria-label="JavaScript, Kotlin, React, and Git">
-  <g fill="#111d38" stroke="#6674a7">
-    <rect x="0.5" y="0.5" width="37" height="39" rx="8"/><rect x="47.5" y="0.5" width="37" height="39" rx="8"/>
-    <rect x="94.5" y="0.5" width="37" height="39" rx="8"/><rect x="140.5" y="0.5" width="37" height="39" rx="8"/>
+  <rect x="0.5" y="0.5" width="37" height="39" rx="10" fill="#fef6db" stroke="#ebd38d" />
+  <rect x="47.5" y="0.5" width="37" height="39" rx="10" fill="#f2ecfe" stroke="#cbb8f2" />
+  <rect x="94.5" y="0.5" width="37" height="39" rx="10" fill="#e9f7fa" stroke="#a9dbe7" />
+  <rect x="140.5" y="0.5" width="37" height="39" rx="10" fill="#ffefe9" stroke="#f1bfb0" />
+
+  <rect x="8" y="9" width="22" height="22" rx="4" fill="#f2cf66" />
+  <text x="12.5" y="25.5" fill="#2b2438" font-family="Arial, sans-serif" font-size="12" font-weight="700">JS</text>
+
+  <path d="M55 9h22L66 20l11 11H55Z" fill="#a78bfa" />
+  <path d="M55 9h22L55 31Z" fill="#f4978e" />
+
+  <g fill="none" stroke="#4ea8c4" stroke-width="1.3">
+    <ellipse cx="113" cy="20" rx="12" ry="4.8" />
+    <ellipse cx="113" cy="20" rx="12" ry="4.8" transform="rotate(60 113 20)" />
+    <ellipse cx="113" cy="20" rx="12" ry="4.8" transform="rotate(-60 113 20)" />
   </g>
-  <rect x="8" y="9" width="22" height="22" fill="#f7df1e"/>
-  <text x="13" y="27" fill="#111" font-family="Arial,sans-serif" font-size="13" font-weight="700">JS</text>
-  <path d="M55 9h22L66 20l11 11H55Z" fill="#b079ff"/>
-  <path d="M55 9h22L55 31Z" fill="#ff8161"/>
-  <g fill="none" stroke="#61dafb" stroke-width="1.2">
-    <ellipse cx="113" cy="20" rx="13" ry="5"/><ellipse cx="113" cy="20" rx="13" ry="5" transform="rotate(60 113 20)"/>
-    <ellipse cx="113" cy="20" rx="13" ry="5" transform="rotate(-60 113 20)"/>
+  <circle cx="113" cy="20" r="2.2" fill="#4ea8c4" />
+
+  <rect x="150" y="11" width="18" height="18" rx="3" transform="rotate(45 159 20)" fill="#e88a72" />
+  <path d="m155 14 10 10m-7-7v10" fill="none" stroke="#ffffff" stroke-width="1.7" />
+  <g fill="#ffffff">
+    <circle cx="158" cy="17" r="2" />
+    <circle cx="165" cy="24" r="2" />
+    <circle cx="158" cy="27" r="2" />
   </g>
-  <circle cx="113" cy="20" r="2" fill="#61dafb"/>
-  <rect x="150" y="11" width="18" height="18" rx="2" transform="rotate(45 159 20)" fill="#f16b4c"/>
-  <path d="m155 14 10 10m-7-7v10" fill="none" stroke="#111d38" stroke-width="1.7"/>
-  <g fill="#111d38"><circle cx="158" cy="17" r="2"/><circle cx="165" cy="24" r="2"/><circle cx="158" cy="27" r="2"/></g>
 </svg>

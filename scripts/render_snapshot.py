@@ -131,6 +131,10 @@ def render(inventory, detected_badges=False, *, live=False):
         stats = read_json(generated_stats)
     username = profile["username"]
     linkedin = profile["linkedin"]
+    portfolio_url = profile.get("portfolio", f"https://{username}.github.io/")
+    email = profile.get("email", "anushj1626@gmail.com")
+    phone = profile.get("phone", "+91 8807354215")
+    phone_href = re.sub(r"[^+\d]", "", phone)
     repositories = public_repositories(inventory, username)
     featured, directory, active = project_sections(repositories, config("projects"), live=live)
 
@@ -201,7 +205,11 @@ def render(inventory, detected_badges=False, *, live=False):
             '  <img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer">\n'
             '</p>\n<p align="center">\n'
             '  <img src="assets/introduction.gif" width="480" alt="Hello, I’m Anushri J. I explore software, AI, and web and mobile development.">\n'
-            f'  <br><a href="{linkedin}"><img src="assets/linkedin.svg" width="140" alt="Connect with Anushri J on LinkedIn"></a>\n'
+            f'  <br>\n'
+            f'  <a href="{portfolio_url}"><img src="assets/portfolio.svg" height="36" alt="Live Portfolio"></a>\n'
+            f'  <a href="{linkedin}"><img src="assets/linkedin.svg" height="36" alt="Connect with Anushri J on LinkedIn"></a>\n'
+            f'  <a href="mailto:{email}"><img src="assets/email.svg" height="36" alt="Email {email}"></a>\n'
+            f'  <a href="tel:{phone_href}"><img src="assets/phone.svg" height="36" alt="Phone {phone}"></a>\n'
             '</p>'
         ),
         "about": profile["about"],
@@ -224,7 +232,7 @@ def render(inventory, detected_badges=False, *, live=False):
         "streak": streak,
         "snake": snake,
         "learning": bullets(profile["learning"]),
-        "contact": f"[LinkedIn]({linkedin}) · [GitHub](https://github.com/{username})",
+        "contact": f"[Live Portfolio]({portfolio_url}) · [Email: {email}](mailto:{email}) · [Phone: {phone}](tel:{phone_href}) · [LinkedIn]({linkedin}) · [GitHub](https://github.com/{username})",
     }
 
 

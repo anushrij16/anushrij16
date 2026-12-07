@@ -1,18 +1,26 @@
 <!-- BEGIN: header -->
 <p align="center">
-  <img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer">
+  <a href="https://anushrij16.github.io/"><img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer"></a>
 </p>
 <p align="center">
   <img src="assets/introduction.gif" width="480" alt="Hello, I’m Anushri J. I explore software, AI, and web and mobile development.">
-  <br><a href="https://www.linkedin.com/in/anushri-j-549a64323/"><img src="assets/linkedin.svg" width="140" alt="Connect with Anushri J on LinkedIn"></a>
+  <br><br>
+  <a href="https://anushrij16.github.io/"><img src="assets/portfolio.svg" height="36" alt="Live Portfolio"></a>
+  <a href="https://www.linkedin.com/in/anushri-j-549a64323/"><img src="assets/linkedin.svg" height="36" alt="Connect with Anushri J on LinkedIn"></a>
+  <a href="mailto:anushj1626@gmail.com"><img src="assets/email.svg" height="36" alt="Email anushj1626@gmail.com"></a>
+  <a href="tel:+918807354215"><img src="assets/phone.svg" height="36" alt="Phone +91 8807354215"></a>
 </p>
 <!-- END: header -->
+
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
 
 ## About Me
 
 <!-- BEGIN: about -->
 I'm an engineering student and aspiring software engineer. My public projects span mobile development, web applications, and experiments with AI.
 <!-- END: about -->
+
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
 
 ## Education and Career Interests
 
@@ -23,6 +31,8 @@ Expected graduation **2028** · CGPA **8.46** · Coimbatore, Tamil Nadu, India
 
 Software Engineering · Artificial Intelligence · Machine Learning · Agentic AI · Full-Stack Development · Front-End Development · Mobile Application Development · Data Analytics · Cloud and DevOps · IoT and Embedded Systems
 <!-- END: education -->
+
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
 
 ## Technical Skills
 
@@ -80,6 +90,8 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 - **pytest** · DevPilot-AI
 <!-- END: skills -->
 
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
+
 ## Featured Projects
 
 <!-- BEGIN: featured -->
@@ -123,6 +135,8 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 - [Smart Todo List](https://github.com/anushrij16/-smart-todo-list) — Task-list project with JavaScript, HTML, and CSS. · Front-end development, Programming and problem solving
 - [CGPA Calculator](https://github.com/anushrij16/CGPA-calculator) — A python based calculator that calculates CGPA, based on credits and subjects. · Programming and problem solving, Academic and hackathon projects
 <!-- END: directory -->
+
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
 
 ## Achievements and Leadership
 
@@ -186,6 +200,8 @@ Current streak **3 days** · Longest in the calendar **3 days** · As of 2026-12
 </picture>
 <!-- END: snake -->
 
+<p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
+
 ## Current Learning and Development Interests
 
 <!-- BEGIN: learning -->
@@ -198,5 +214,5 @@ Current streak **3 days** · Longest in the calendar **3 days** · As of 2026-12
 ## Connect With Me
 
 <!-- BEGIN: contact -->
-[LinkedIn](https://www.linkedin.com/in/anushri-j-549a64323/) · [GitHub](https://github.com/anushrij16)
+[Live Portfolio](https://anushrij16.github.io/) · [Email: anushj1626@gmail.com](mailto:anushj1626@gmail.com) · [Phone: +91 8807354215](tel:+918807354215) · [LinkedIn](https://www.linkedin.com/in/anushri-j-549a64323/) · [GitHub](https://github.com/anushrij16)
 <!-- END: contact -->

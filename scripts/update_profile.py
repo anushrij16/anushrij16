@@ -74,20 +74,27 @@ def build_inventory(client, owner, previous_ids, settings, cached_projects):
 def technology_badges(active, manual_skills):
     baseline = {name.casefold() for group in manual_skills.values() for name in group}
     names = {name for repo in active for name in repo["technologies"] if name.casefold() not in baseline}
+    pastel_pills = (
+        ("f3ecfe", "c8b6f2", "4a3a78", "8b74d8"),
+        ("fdf0f5", "f0c2d4", "7d3651", "d97c98"),
+        ("ecf8f3", "b5e2cf", "296150", "5ea892"),
+        ("fff5ec", "f2c8a7", "7b4828", "d4885c"),
+    )
     tiles = []
     x, y, width = 0, 0, 620
-    for name in sorted(names, key=str.casefold):
+    for idx, name in enumerate(sorted(names, key=str.casefold)):
         color = TECH_DETAILS.get(name, (None, None))[1] or LANGUAGE_COLORS.get(name)
         if not color:
             continue
+        bg, stroke, ink, dot = pastel_pills[idx % len(pastel_pills)]
         tile_width = 30 + len(name) * 8
         if x + tile_width > width:
             x, y = 0, y + 34
         label = escape(name)
         tiles.append(
-            f'<rect x="{x}" y="{y}" width="{tile_width}" height="28" rx="6" fill="#{color}"/>'
-            f'<path d="m{x + 9} {y + 14} 4-4 4 4-4 4z" fill="#fff"/>'
-            f'<text x="{x + 22}" y="{y + 18}" fill="#fff">{label}</text>'
+            f'<rect x="{x}" y="{y}" width="{tile_width}" height="28" rx="8" fill="#{bg}" stroke="#{stroke}"/>'
+            f'<path d="m{x + 9} {y + 14} 4-4 4 4-4 4z" fill="#{dot}"/>'
+            f'<text x="{x + 22}" y="{y + 18}" fill="#{ink}" font-weight="600">{label}</text>'
         )
         x += tile_width + 8
     body = "\n".join(tiles)
