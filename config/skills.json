@@ -1,0 +1,58 @@
+{
+  "Programming languages": [
+    "Python",
+    "Java",
+    "C",
+    "Kotlin",
+    "JavaScript"
+  ],
+  "Web development": [
+    "React",
+    "Vite",
+    "Tailwind CSS",
+    "HTML",
+    "CSS",
+    "REST APIs"
+  ],
+  "Mobile development": [
+    "Android",
+    "Jetpack Compose",
+    "Material 3",
+    "Retrofit",
+    "Room",
+    "DataStore",
+    "Coroutines",
+    "WorkManager"
+  ],
+  "Cloud and databases": [
+    "Firebase Authentication",
+    "Firestore",
+    "Supabase",
+    "PostgreSQL",
+    "Netlify",
+    "Vercel"
+  ],
+  "AI and machine learning": [
+    "Python ML models",
+    "Data preprocessing",
+    "Model evaluation",
+    "Gemini API",
+    "Kaggle"
+  ],
+  "IoT and embedded systems": [
+    "Arduino",
+    "RFID",
+    "Load cells",
+    "Sensor interfacing",
+    "DWIN display"
+  ],
+  "Tools and engineering practices": [
+    "Git",
+    "GitHub",
+    "CI/CD",
+    "VS Code",
+    "MVVM",
+    "Clean Architecture",
+    "Prompt Engineering"
+  ]
+}

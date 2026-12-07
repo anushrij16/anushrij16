@@ -1,0 +1,38 @@
+name: Update contribution animation
+
+"on":
+  schedule:
+    - cron: "43 3 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: profile-generated-content
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  update:
+    if: ${{ github.repository == 'anushrij16/anushrij16' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the current default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Generate and validate public contribution assets
+        run: python3 scripts/update_contributions.py
+      - name: Commit generated changes
+        env:
+          PROFILE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- README.md assets/contribution-snake-light.svg assets/contribution-snake-dark.svg generated/contributions.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git diff --cached --check
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update contribution animation"
+          git push origin "HEAD:refs/heads/$PROFILE_BRANCH"

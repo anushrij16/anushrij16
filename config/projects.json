@@ -1,0 +1,79 @@
+{
+  "featured": [
+    "DevPilot-AI",
+    "MausamIQ",
+    "AI-Gesture-mouse",
+    "EXPENSE-TRACKER"
+  ],
+  "include": [],
+  "exclude": [],
+  "overrides": {
+    "DevPilot-AI": {
+      "title": "DevPilot AI",
+      "categories": [
+        "AI and developer tooling"
+      ],
+      "summary": "Python and TypeScript project with PowerShell and Dockerfile evidence."
+    },
+    "DevPilot2-AI": {
+      "categories": [
+        "AI and developer tooling"
+      ],
+      "summary": "No default branch or code languages in the inventory."
+    },
+    "MausamIQ": {
+      "categories": [
+        "Android and mobile development",
+        "Academic and hackathon projects"
+      ],
+      "summary": "Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript."
+    },
+    "Mausam-Website": {
+      "title": "Mausam Website",
+      "categories": [
+        "Front-end development"
+      ],
+      "summary": "TypeScript weather project candidate. Its relationship to MausamIQ is under review."
+    },
+    "AI-Gesture-mouse": {
+      "title": "AI Gesture Mouse",
+      "categories": [
+        "AI and machine learning",
+        "Python projects"
+      ],
+      "summary": "Python project named for gesture-based mouse interaction."
+    },
+    "EXPENSE-TRACKER": {
+      "title": "Expense Tracker",
+      "categories": [
+        "Web applications",
+        "Python projects"
+      ],
+      "summary": "Expense-tracking project with HTML, CSS, and Python source."
+    },
+    "Autopilot-ai": {
+      "title": "AutoPilot AI",
+      "categories": [
+        "AI and automation"
+      ],
+      "summary": "Operations manager concept described as using AI and digital-twin simulation."
+    },
+    "-smart-todo-list": {
+      "title": "Smart Todo List",
+      "categories": [
+        "Front-end development"
+      ],
+      "learning": true,
+      "summary": "Task-list project with JavaScript, HTML, and CSS."
+    },
+    "CGPA-calculator": {
+      "title": "CGPA Calculator",
+      "categories": [
+        "Programming and problem solving",
+        "Academic and hackathon projects"
+      ],
+      "learning": true,
+      "summary": "Python calculator that uses subjects and credits."
+    }
+  }
+}

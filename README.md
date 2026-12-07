@@ -1,0 +1,178 @@
+<!-- BEGIN: header -->
+<p align="center">
+  <img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer">
+</p>
+<p align="center">
+  <img src="assets/introduction.gif" width="480" alt="Hello, I’m Anushri J. I explore software, AI, and web and mobile development.">
+  <br><a href="https://www.linkedin.com/in/anushri-j-549a64323/"><img src="assets/linkedin.svg" width="140" alt="Connect with Anushri J on LinkedIn"></a>
+</p>
+<!-- END: header -->
+
+## About Me
+
+<!-- BEGIN: about -->
+I'm an engineering student and aspiring software engineer. My public projects span mobile development, web applications, and experiments with AI.
+<!-- END: about -->
+
+## Education and Career Interests
+
+<!-- BEGIN: education -->
+**B.E. Electronics and Communication Engineering** · Sri Shakthi Institute of Engineering and Technology, Coimbatore
+
+Expected graduation **2028** · CGPA **8.46** · Coimbatore, Tamil Nadu, India
+
+Software Engineering · Artificial Intelligence · Machine Learning · Agentic AI · Full-Stack Development · Front-End Development · Mobile Application Development · Data Analytics · Cloud and DevOps · IoT and Embedded Systems
+<!-- END: education -->
+
+## Technical Skills
+
+<!-- BEGIN: skills -->
+### Resume and Confirmed Skills
+
+<img src="assets/tech-icons.svg" width="178" alt="JavaScript, Kotlin, React, and Git">
+
+**Programming languages** · Python, Java, C, Kotlin, JavaScript
+
+**Web development** · React, Vite, Tailwind CSS, HTML, CSS, REST APIs
+
+**Mobile development** · Android, Jetpack Compose, Material 3, Retrofit, Room, DataStore, Coroutines, WorkManager
+
+**Cloud and databases** · Firebase Authentication, Firestore, Supabase, PostgreSQL, Netlify, Vercel
+
+**AI and machine learning** · Python ML models, Data preprocessing, Model evaluation, Gemini API, Kaggle
+
+**IoT and embedded systems** · Arduino, RFID, Load cells, Sensor interfacing, DWIN display
+
+**Tools and engineering practices** · Git, GitHub, CI/CD, VS Code, MVVM, Clean Architecture, Prompt Engineering
+
+### Additional Technology Signals from Public Projects
+
+**Language and file classifications**
+
+- **Dockerfile** · DevPilot-AI
+- **PowerShell** · DevPilot-AI
+- **TypeScript** · DevPilot-AI, Mausam-Website, MausamIQ
+<!-- END: skills -->
+
+## Featured Projects
+
+<!-- BEGIN: featured -->
+- [DevPilot AI](https://github.com/anushrij16/DevPilot-AI) — Python and TypeScript project with PowerShell and Dockerfile evidence.
+- [MausamIQ](https://github.com/anushrij16/MausamIQ) — Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript.
+- [AI Gesture Mouse](https://github.com/anushrij16/AI-Gesture-mouse) — Python project named for gesture-based mouse interaction.
+- [Expense Tracker](https://github.com/anushrij16/EXPENSE-TRACKER) — Expense-tracking project with HTML, CSS, and Python source.
+<!-- END: featured -->
+
+## Project Directory
+
+<!-- BEGIN: directory -->
+8 projects in the active directory.
+
+### AI and automation
+
+- [AutoPilot AI](https://github.com/anushrij16/Autopilot-ai) — Operations manager concept described as using AI and digital-twin simulation.
+
+### AI and developer tooling
+
+- [DevPilot AI](https://github.com/anushrij16/DevPilot-AI) — Python and TypeScript project with PowerShell and Dockerfile evidence.
+
+### AI and machine learning
+
+- [AI Gesture Mouse](https://github.com/anushrij16/AI-Gesture-mouse) — Python project named for gesture-based mouse interaction. · Python projects
+
+### Android and mobile development
+
+- [MausamIQ](https://github.com/anushrij16/MausamIQ) — Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript. · Academic and hackathon projects
+
+### Front-end development
+
+- [Mausam Website](https://github.com/anushrij16/Mausam-Website) — TypeScript weather project candidate. Its relationship to MausamIQ is under review.
+
+### Web applications
+
+- [Expense Tracker](https://github.com/anushrij16/EXPENSE-TRACKER) — Expense-tracking project with HTML, CSS, and Python source. · Python projects
+
+### Learning Projects
+
+- [Smart Todo List](https://github.com/anushrij16/-smart-todo-list) — Task-list project with JavaScript, HTML, and CSS. · Front-end development
+- [CGPA Calculator](https://github.com/anushrij16/CGPA-calculator) — Python calculator that uses subjects and credits. · Programming and problem solving, Academic and hackathon projects
+
+<details>
+<summary>Other public repositories</summary>
+
+- [DevPilot2-AI](https://github.com/anushrij16/DevPilot2-AI) — No default branch or code languages in the inventory. · AI and developer tooling
+
+</details>
+<!-- END: directory -->
+
+## Achievements and Leadership
+
+<!-- BEGIN: achievements -->
+- Second Place, Best Manager Technical Event, Udhayam 2026, KIT College
+- Second Prize, Paper Presentation, KPR Institute of Engineering and Technology
+- Paper Presenter, IEEE International Conference, NIT Srinagar
+- Smart India Hackathon 2026, college-level participation with MausamIQ and VeriMetrix prototypes
+- Organizer, e-tronix Hackathon, Sri Shakthi Institute of Engineering and Technology
+<!-- END: achievements -->
+
+## Certifications and Internships
+
+<!-- BEGIN: certifications -->
+- GenAI Powered Data Analytics Job Simulation — Tata, Forage
+- Intermediate Coding in Python with AI — Unstop
+- Programming in C — Infosys Springboard
+- AI for Beginners — HP LIFE
+<!-- END: certifications -->
+
+## GitHub Statistics
+
+<!-- BEGIN: statistics -->
+**9 public repositories** in the supplied inventory · **8** in the active project directory.
+
+[View GitHub activity](https://github.com/anushrij16)
+<!-- END: statistics -->
+
+## Programming Language Distribution
+
+<!-- BEGIN: languages -->
+Share of GitHub-reported language bytes across the active directory.
+
+| Language or file type | Share |
+| --- | ---: |
+| Kotlin | 38.5% |
+| TypeScript | 36.4% |
+| Python | 15.7% |
+| CSS | 5.2% |
+| HTML | 1.7% |
+| PowerShell | 1.6% |
+| JavaScript | 0.8% |
+| Java | 0.1% |
+| Dockerfile | <0.1% |
+<!-- END: languages -->
+
+## Contribution Streak
+
+<!-- BEGIN: streak -->
+Verified streak totals are currently unavailable. [View the contribution calendar](https://github.com/anushrij16#year-list-container).
+<!-- END: streak -->
+
+## Contribution Snake
+
+<!-- BEGIN: snake -->
+The animation will appear after the first successful contribution refresh.
+<!-- END: snake -->
+
+## Current Learning and Development Interests
+
+<!-- BEGIN: learning -->
+- Agentic AI and automation
+- Full-stack and front-end development
+- Android development
+- Cloud and CI/CD
+<!-- END: learning -->
+
+## Connect With Me
+
+<!-- BEGIN: contact -->
+[LinkedIn](https://www.linkedin.com/in/anushri-j-549a64323/) · [GitHub](https://github.com/anushrij16)
+<!-- END: contact -->

@@ -1,0 +1,50 @@
+name: Update public profile
+
+"on":
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/profile.json"
+      - "config/projects.json"
+      - "config/skills.json"
+      - "scripts/discover_repositories.py"
+      - "scripts/detect_skills.py"
+      - "scripts/render_snapshot.py"
+      - "scripts/update_profile.py"
+      - ".github/workflows/update-profile.yml"
+
+concurrency:
+  group: profile-generated-content
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  update:
+    if: ${{ github.repository == 'anushrij16/anushrij16' && github.ref_name == github.event.repository.default_branch }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the current default branch
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Discover and validate public projects
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/update_profile.py
+      - name: Commit generated changes
+        env:
+          PROFILE_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          git add -- README.md generated/project-evidence.json generated/detected-technologies.svg
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git diff --cached --check
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update public project directory"
+          git push origin "HEAD:refs/heads/$PROFILE_BRANCH"

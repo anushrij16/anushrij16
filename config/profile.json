@@ -1,0 +1,29 @@
+{
+  "name": "Anushri J",
+  "username": "anushrij16",
+  "linkedin": "https://www.linkedin.com/in/anushri-j-549a64323/",
+  "location": "Coimbatore, Tamil Nadu, India",
+  "degree": "B.E. Electronics and Communication Engineering",
+  "institution": "Sri Shakthi Institute of Engineering and Technology, Coimbatore",
+  "graduation": 2028,
+  "cgpa": 8.46,
+  "about": "I'm an engineering student and aspiring software engineer. My public projects span mobile development, web applications, and experiments with AI.",
+  "interests": [
+    "Software Engineering",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Agentic AI",
+    "Full-Stack Development",
+    "Front-End Development",
+    "Mobile Application Development",
+    "Data Analytics",
+    "Cloud and DevOps",
+    "IoT and Embedded Systems"
+  ],
+  "learning": [
+    "Agentic AI and automation",
+    "Full-stack and front-end development",
+    "Android development",
+    "Cloud and CI/CD"
+  ]
+}
