@@ -47,11 +47,37 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 
 ### Additional Technology Signals from Public Projects
 
-**Language and file classifications**
+![Detected technology badges](generated/detected-technologies.svg)
 
-- **Dockerfile** · DevPilot-AI
+**AI and machine learning**
+
+- **MediaPipe** · AI-Gesture-mouse
+- **OpenAI API** · DevPilot-AI
+- **OpenCV** · AI-Gesture-mouse
+
+**Back-end**
+
+- **FastAPI** · Autopilot-ai, DevPilot-AI
+- **Flask** · EXPENSE-TRACKER
+
+**Cloud and DevOps**
+
+- **Docker** · DevPilot-AI
+- **Docker Compose** · DevPilot-AI
+- **GitHub Actions** · DevPilot-AI
+
+**Mobile**
+
+- **React Native** · Mausam-Website
+
+**Programming languages and file types**
+
 - **PowerShell** · DevPilot-AI
 - **TypeScript** · DevPilot-AI, Mausam-Website, MausamIQ
+
+**Testing**
+
+- **pytest** · DevPilot-AI
 <!-- END: skills -->
 
 ## Featured Projects
@@ -70,11 +96,11 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 
 ### AI and automation
 
-- [AutoPilot AI](https://github.com/anushrij16/Autopilot-ai) — Operations manager concept described as using AI and digital-twin simulation.
+- [AutoPilot AI](https://github.com/anushrij16/Autopilot-ai) — AutoPilot AI – Autonomous Operations Manager using AI and Digital Twin Simulation · Backend development
 
 ### AI and developer tooling
 
-- [DevPilot AI](https://github.com/anushrij16/DevPilot-AI) — Python and TypeScript project with PowerShell and Dockerfile evidence.
+- [DevPilot AI](https://github.com/anushrij16/DevPilot-AI) — Python and TypeScript project with PowerShell and Dockerfile evidence. · Full-stack development, Front-end development, Backend development, Cloud and DevOps
 
 ### AI and machine learning
 
@@ -82,27 +108,20 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 
 ### Android and mobile development
 
-- [MausamIQ](https://github.com/anushrij16/MausamIQ) — Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript. · Academic and hackathon projects
+- [MausamIQ](https://github.com/anushrij16/MausamIQ) — Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript. · Academic and hackathon projects, Front-end development
 
 ### Front-end development
 
-- [Mausam Website](https://github.com/anushrij16/Mausam-Website) — TypeScript weather project candidate. Its relationship to MausamIQ is under review.
+- [Mausam Website](https://github.com/anushrij16/Mausam-Website) — TypeScript weather project candidate. Its relationship to MausamIQ is under review. · Android and mobile development
 
 ### Web applications
 
-- [Expense Tracker](https://github.com/anushrij16/EXPENSE-TRACKER) — Expense-tracking project with HTML, CSS, and Python source. · Python projects
+- [Expense Tracker](https://github.com/anushrij16/EXPENSE-TRACKER) — Expense-tracking project with HTML, CSS, and Python source. · Python projects, Backend development
 
 ### Learning Projects
 
-- [Smart Todo List](https://github.com/anushrij16/-smart-todo-list) — Task-list project with JavaScript, HTML, and CSS. · Front-end development
-- [CGPA Calculator](https://github.com/anushrij16/CGPA-calculator) — Python calculator that uses subjects and credits. · Programming and problem solving, Academic and hackathon projects
-
-<details>
-<summary>Other public repositories</summary>
-
-- [DevPilot2-AI](https://github.com/anushrij16/DevPilot2-AI) — No default branch or code languages in the inventory. · AI and developer tooling
-
-</details>
+- [Smart Todo List](https://github.com/anushrij16/-smart-todo-list) — Task-list project with JavaScript, HTML, and CSS. · Front-end development, Programming and problem solving
+- [CGPA Calculator](https://github.com/anushrij16/CGPA-calculator) — A python based calculator that calculates CGPA, based on credits and subjects. · Programming and problem solving, Academic and hackathon projects
 <!-- END: directory -->
 
 ## Achievements and Leadership
@@ -127,7 +146,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## GitHub Statistics
 
 <!-- BEGIN: statistics -->
-**9 public repositories** in the supplied inventory · **8** in the active project directory.
+**9 public repositories** in the GitHub public inventory · **8** in the active project directory.
 
 [View GitHub activity](https://github.com/anushrij16)
 <!-- END: statistics -->

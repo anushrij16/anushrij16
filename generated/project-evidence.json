@@ -1,0 +1,816 @@
+{
+  "scanVersion": "937d8f49bcb58859342413c800202d47de465f6e58d8932b9f73fcc168ca05f6",
+  "repositories": [
+    {
+      "id": "1482357780",
+      "name": "-smart-todo-list",
+      "aliases": [
+        "-smart-todo-list"
+      ],
+      "url": "https://github.com/anushrij16/-smart-todo-list",
+      "tree": "3107248b9ccc87f1f9d1efb695ae7c199cfc934b",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 2097
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 1115
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 3036
+        }
+      ],
+      "technologies": {
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "style.css"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "index.html"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "script.js"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1482363047",
+      "name": "AI-Gesture-mouse",
+      "aliases": [
+        "AI-Gesture-mouse"
+      ],
+      "url": "https://github.com/anushrij16/AI-Gesture-mouse",
+      "tree": "b047aa0fba59ffb30275e46883e8e3484a961457",
+      "languages": [
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 12287
+        }
+      ],
+      "technologies": {
+        "MediaPipe": [
+          {
+            "kind": "source import",
+            "path": "hand_tracker.py"
+          }
+        ],
+        "OpenCV": [
+          {
+            "kind": "source import",
+            "path": "hand_tracker.py"
+          },
+          {
+            "kind": "source import",
+            "path": "main.py"
+          }
+        ],
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "gesture_engine.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1162224594",
+      "name": "Autopilot-ai",
+      "aliases": [
+        "Autopilot-ai"
+      ],
+      "url": "https://github.com/anushrij16/Autopilot-ai",
+      "tree": "81068459b24e3a66623f1e46f809ebfdec4076dd",
+      "languages": [
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 1723
+        },
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 1447
+        }
+      ],
+      "technologies": {
+        "FastAPI": [
+          {
+            "kind": "source import",
+            "path": "main.py"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "index.html"
+          }
+        ],
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "main.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1472763827",
+      "name": "CGPA-calculator",
+      "aliases": [
+        "CGPA-calculator"
+      ],
+      "url": "https://github.com/anushrij16/CGPA-calculator",
+      "tree": "84b65c193f6ea8b744bd446ed0836c1cb990580c",
+      "languages": [
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 266
+        }
+      ],
+      "technologies": {
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "main.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1484719260",
+      "name": "DevPilot-AI",
+      "aliases": [
+        "DevPilot-AI"
+      ],
+      "url": "https://github.com/anushrij16/DevPilot-AI",
+      "tree": "131430d0bc2ca6e66d8c406a55cadaf8abb03f58",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 60107
+        },
+        {
+          "node": {
+            "name": "Dockerfile"
+          },
+          "size": 905
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 511
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 853
+        },
+        {
+          "node": {
+            "name": "PowerShell"
+          },
+          "size": 19117
+        },
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 163375
+        },
+        {
+          "node": {
+            "name": "TypeScript"
+          },
+          "size": 82394
+        }
+      ],
+      "technologies": {
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "frontend/src/index.css"
+          }
+        ],
+        "Docker": [
+          {
+            "kind": "configuration",
+            "path": "backend/Dockerfile"
+          },
+          {
+            "kind": "configuration",
+            "path": "compose.yaml"
+          },
+          {
+            "kind": "configuration",
+            "path": "frontend/Dockerfile"
+          }
+        ],
+        "Docker Compose": [
+          {
+            "kind": "configuration",
+            "path": "compose.yaml"
+          }
+        ],
+        "FastAPI": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/pyproject.toml"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/app/api/ai.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/app/api/v1.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/app/main.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_ai.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_api.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_hardening.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_health.py"
+          }
+        ],
+        "Gemini API": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/pyproject.toml"
+          }
+        ],
+        "GitHub Actions": [
+          {
+            "kind": "configuration",
+            "path": ".github/workflows/ci.yml"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "frontend/index.html"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "frontend/eslint.config.js"
+          }
+        ],
+        "OpenAI API": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/pyproject.toml"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_ai.py"
+          }
+        ],
+        "PostgreSQL": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/pyproject.toml"
+          }
+        ],
+        "PowerShell": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "start-dev.ps1"
+          }
+        ],
+        "pytest": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/pyproject.toml"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/conftest.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_ai.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_analysis.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_api.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_database_isolation.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_hardening.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/tests/test_health.py"
+          }
+        ],
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "backend/app/__init__.py"
+          }
+        ],
+        "React": [
+          {
+            "kind": "direct dependency",
+            "path": "frontend/package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "frontend/src/App.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "frontend/src/main.tsx"
+          }
+        ],
+        "Tailwind CSS": [
+          {
+            "kind": "direct dependency",
+            "path": "frontend/package.json"
+          }
+        ],
+        "TypeScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "frontend/src/App.tsx"
+          }
+        ],
+        "Vite": [
+          {
+            "kind": "direct dependency",
+            "path": "frontend/package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "frontend/vite.config.ts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1484724724",
+      "name": "DevPilot2-AI",
+      "aliases": [
+        "DevPilot2-AI"
+      ],
+      "url": "https://github.com/anushrij16/DevPilot2-AI",
+      "tree": null,
+      "languages": [],
+      "technologies": {}
+    },
+    {
+      "id": "1214474255",
+      "name": "EXPENSE-TRACKER",
+      "aliases": [
+        "EXPENSE-TRACKER"
+      ],
+      "url": "https://github.com/anushrij16/EXPENSE-TRACKER",
+      "tree": "0d8f683e22db9ad869e8d62bf0a32e5d9525ef3f",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 254
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 15442
+        },
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 11505
+        }
+      ],
+      "technologies": {
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "style.css"
+          }
+        ],
+        "Flask": [
+          {
+            "kind": "source import",
+            "path": "app.py"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "add_expense.html"
+          }
+        ],
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "app.py"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1345729674",
+      "name": "Mausam-Website",
+      "aliases": [
+        "Mausam-Website"
+      ],
+      "url": "https://github.com/anushrij16/Mausam-Website",
+      "tree": "a790239a593aafb0fbf8ddc300e9c26ee21c6f99",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 59
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 763
+        },
+        {
+          "node": {
+            "name": "Java"
+          },
+          "size": 1294
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 5100
+        },
+        {
+          "node": {
+            "name": "TypeScript"
+          },
+          "size": 189082
+        }
+      ],
+      "technologies": {
+        "Android": [
+          {
+            "kind": "configuration",
+            "path": "android/app/build.gradle"
+          },
+          {
+            "kind": "configuration",
+            "path": "android/app/src/main/AndroidManifest.xml"
+          }
+        ],
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "src/index.css"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "index.html"
+          }
+        ],
+        "Java": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "android/app/src/androidTest/java/com/getcapacitor/myapp/ExampleInstrumentedTest.java"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM_MOBILE/eslint.config.js"
+          }
+        ],
+        "React": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM_MOBILE/package.json"
+          },
+          {
+            "kind": "direct dependency",
+            "path": "package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/components/external-link.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/components/parallax-scroll-view.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "src/App.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "src/main.tsx"
+          }
+        ],
+        "React Native": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM_MOBILE/package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/app/modal.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/components/parallax-scroll-view.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/components/themed-text.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/components/themed-view.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM_MOBILE/constants/theme.ts"
+          }
+        ],
+        "Supabase": [
+          {
+            "kind": "direct dependency",
+            "path": "package.json"
+          }
+        ],
+        "Tailwind CSS": [
+          {
+            "kind": "direct dependency",
+            "path": "package.json"
+          }
+        ],
+        "TypeScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM_MOBILE/app/_layout.tsx"
+          }
+        ],
+        "Vite": [
+          {
+            "kind": "direct dependency",
+            "path": "package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "vite.config.ts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1344507157",
+      "name": "MausamIQ",
+      "aliases": [
+        "MausamIQ"
+      ],
+      "url": "https://github.com/anushrij16/MausamIQ",
+      "tree": "53b7600f2afaf3505a639112376d7f5aa754b3a3",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 59
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 763
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 1261
+        },
+        {
+          "node": {
+            "name": "Kotlin"
+          },
+          "size": 463878
+        },
+        {
+          "node": {
+            "name": "TypeScript"
+          },
+          "size": 167560
+        }
+      ],
+      "technologies": {
+        "Android": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/src/main/AndroidManifest.xml"
+          },
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "app/src/main/AndroidManifest.xml"
+          },
+          {
+            "kind": "configuration",
+            "path": "build.gradle.kts"
+          }
+        ],
+        "Coroutines": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          }
+        ],
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/index.css"
+          }
+        ],
+        "DataStore": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "app/build.gradle.kts"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/index.html"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/eslint.config.js"
+          }
+        ],
+        "Jetpack Compose": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "app/build.gradle.kts"
+          }
+        ],
+        "Kotlin": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          }
+        ],
+        "Material 3": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "app/build.gradle.kts"
+          }
+        ],
+        "React": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/App.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/components/LoginPage.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/components/OnboardingPage.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/components/SettingsPanel.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/components/VoiceAssistant.tsx"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/main.tsx"
+          }
+        ],
+        "Supabase": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/package.json"
+          }
+        ],
+        "Tailwind CSS": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/package.json"
+          }
+        ],
+        "TypeScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/src/App.tsx"
+          }
+        ],
+        "Vite": [
+          {
+            "kind": "direct dependency",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/package.json"
+          },
+          {
+            "kind": "source import",
+            "path": "MAUSAM WEBSITE/MAUSAM_CLAUDE-1/vite.config.ts"
+          }
+        ],
+        "WorkManager": [
+          {
+            "kind": "configuration",
+            "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          }
+        ]
+      }
+    }
+  ]
+}
