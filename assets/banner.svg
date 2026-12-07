@@ -23,13 +23,20 @@
     <pattern id="softGrid" width="32" height="32" patternUnits="userSpaceOnUse">
       <path d="M32 0H0V32" fill="none" stroke="#b9abc9" stroke-opacity="0.18" />
     </pattern>
+    <clipPath id="bannerClip">
+      <rect width="960" height="260" rx="24" />
+    </clipPath>
+    <style>
+      @media (prefers-reduced-motion: reduce) {
+        .snow-layer { display: none; }
+      }
+    </style>
   </defs>
 
   <rect width="960" height="260" rx="24" fill="url(#pastelBg)" />
   <rect width="960" height="260" rx="24" fill="url(#softGrid)" />
   <rect width="960" height="260" rx="24" fill="url(#roseOrb)" />
   <rect width="960" height="260" rx="24" fill="url(#lavenderOrb)" />
-  <rect x="1" y="1" width="958" height="258" rx="23" fill="none" stroke="#dfd3ec" stroke-width="1.5" />
 
   <!-- Decorative Soft Geometric Accents -->
   <g transform="translate(808, 130)" opacity="0.9">
@@ -37,6 +44,51 @@
     <circle cx="0" cy="0" r="56" fill="none" stroke="url(#accentGrad)" stroke-width="2" stroke-dasharray="5 5" />
     <path d="M-24 -18 L-42 0 L-24 18 M24 -18 L42 0 L24 18 M8 -24 L-8 24" fill="none" stroke="#7c63c9" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
   </g>
+
+  <!-- Gentle Falling Pastel Snowflakes -->
+  <g class="snow-layer" clip-path="url(#bannerClip)">
+    <circle cx="80" cy="-10" r="3.2" fill="#ffffff" stroke="#c8b6f2" stroke-width="1" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 12 140; -6 285" dur="9s" begin="0s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="170" cy="-12" r="2.4" fill="#ffffff" stroke="#efc0d3" stroke-width="0.9" opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -10 140; 8 285" dur="11s" begin="-3s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="255" cy="-10" r="3.6" fill="#ffffff" stroke="#b5e2cf" stroke-width="1" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 14 140; -8 285" dur="8.5s" begin="-1.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="345" cy="-14" r="2.6" fill="#ffffff" stroke="#c8b6f2" stroke-width="0.9" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -8 140; 10 285" dur="12s" begin="-5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="430" cy="-10" r="3.0" fill="#ffffff" stroke="#efc0d3" stroke-width="1" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 10 140; -6 285" dur="10s" begin="-2.2s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="520" cy="-12" r="2.2" fill="#ffffff" stroke="#b5e2cf" stroke-width="0.9" opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -12 140; 6 285" dur="13s" begin="-6s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="610" cy="-10" r="3.5" fill="#ffffff" stroke="#c8b6f2" stroke-width="1" opacity="0.9">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 10 140; -10 285" dur="9.5s" begin="-4s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="695" cy="-14" r="2.5" fill="#ffffff" stroke="#efc0d3" stroke-width="0.9" opacity="0.8">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -9 140; 9 285" dur="11.5s" begin="-1s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="775" cy="-10" r="3.1" fill="#ffffff" stroke="#b5e2cf" stroke-width="1" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 8 140; -8 285" dur="8.8s" begin="-4.5s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="860" cy="-12" r="2.8" fill="#ffffff" stroke="#c8b6f2" stroke-width="1" opacity="0.85">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -11 140; 7 285" dur="10.5s" begin="-2.8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="920" cy="-10" r="2.4" fill="#ffffff" stroke="#efc0d3" stroke-width="0.9" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 7 140; -5 285" dur="12.5s" begin="-7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="125" cy="-14" r="2.0" fill="#ffffff" stroke="#b5e2cf" stroke-width="0.8" opacity="0.7">
+      <animateTransform attributeName="transform" type="translate" values="0 0; -6 140; 8 285" dur="14s" begin="-8s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="480" cy="-14" r="2.3" fill="#ffffff" stroke="#c8b6f2" stroke-width="0.9" opacity="0.75">
+      <animateTransform attributeName="transform" type="translate" values="0 0; 9 140; -7 285" dur="11.2s" begin="-5.5s" repeatCount="indefinite" />
+    </circle>
+  </g>
+
+  <rect x="1" y="1" width="958" height="258" rx="23" fill="none" stroke="#dfd3ec" stroke-width="1.5" />
 
   <!-- Top Accent Rule -->
   <rect x="52" y="42" width="84" height="5" rx="2.5" fill="url(#accentGrad)" />
