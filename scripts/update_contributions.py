@@ -1,13 +1,11 @@
 """Build a contribution animation and streak from GitHub's public calendar."""
 
 from datetime import date, datetime, timedelta, timezone
-from html.parser import HTMLParser
 import json
-import re
-from urllib.parse import quote
+import os
 from xml.etree import ElementTree
 
-from discover_repositories import DiscoveryError, GitHub
+from discover_repositories import API, DiscoveryError, GitHub
 from render_snapshot import ROOT, config, fill_markers, snake_section, streak_section
 from update_profile import atomic_write, validate_profile
 
@@ -17,46 +15,72 @@ PALETTES = {
 }
 
 
-class CalendarParser(HTMLParser):
-    def __init__(self):
-        super().__init__()
-        self.days = {}
+CALENDAR_QUERY = """
+query ProfileCalendar($login: String!) {
+  user(login: $login) {
+    login
+    contributionsCollection {
+      contributionCalendar {
+        weeks {
+          contributionDays { date contributionCount contributionLevel }
+        }
+      }
+    }
+  }
+}
+"""
+LEVELS = {
+    "NONE": 0,
+    "FIRST_QUARTILE": 1,
+    "SECOND_QUARTILE": 2,
+    "THIRD_QUARTILE": 3,
+    "FOURTH_QUARTILE": 4,
+}
 
-    def handle_starttag(self, tag, attrs):
-        attributes = dict(attrs)
-        if tag != "td" or "ContributionCalendar-day" not in (attributes.get("class") or "").split():
-            return
-        day, level = attributes.get("data-date"), attributes.get("data-level")
-        if day is None and level is None:
-            return
-        if not day or not re.fullmatch(r"[0-4]", level or ""):
-            raise DiscoveryError("GitHub returned an invalid contribution calendar cell")
-        parsed = date.fromisoformat(day)
-        if parsed in self.days:
-            raise DiscoveryError("GitHub returned duplicate contribution calendar dates")
-        self.days[parsed] = int(level)
 
+def contribution_days(client, owner, today):
+    if not client.token:
+        raise DiscoveryError("Set GITHUB_TOKEN to read the contribution calendar")
+    request = json.dumps({"query": CALENDAR_QUERY, "variables": {"login": owner}}).encode("utf-8")
+    payload, _ = client.request(API + "/graphql", data=request)
+    result = json.loads(payload)
+    if result.get("errors"):
+        raise DiscoveryError("GitHub GraphQL returned an error for the contribution calendar")
+    user = result["data"].get("user")
+    if not user or user["login"].casefold() != owner.casefold():
+        raise DiscoveryError("GitHub GraphQL did not return the requested profile")
+    weeks = user["contributionsCollection"]["contributionCalendar"]["weeks"]
+    days = {}
+    earliest = today - timedelta(days=365)
+    for week in weeks:
+        for cell in week["contributionDays"]:
+            day = date.fromisoformat(cell["date"])
+            if not earliest <= day <= today:
+                continue
+            level = LEVELS[cell["contributionLevel"]]
+            count = cell["contributionCount"]
+            if type(count) is not int or count < 0 or bool(count) != bool(level):
+                raise DiscoveryError("GitHub GraphQL returned inconsistent contribution data")
+            if day in days:
+                raise DiscoveryError("GitHub GraphQL returned duplicate contribution dates")
+            days[day] = level
 
-def public_days(page, today):
-    parser = CalendarParser()
-    parser.feed(page)
-    parser.close()
-    days = sorted((day, level) for day, level in parser.days.items() if day <= today)
+    ordered = sorted(days.items())
     if (
-        not 350 <= len(days) <= 371
-        or days[-1][0] < today - timedelta(days=2)
-        or any(end[0] - start[0] != timedelta(days=1) for start, end in zip(days, days[1:]))
+        not ordered
+        or ordered[-1][0] < today - timedelta(days=1)
+        or any(end[0] - start[0] != timedelta(days=1) for start, end in zip(ordered, ordered[1:]))
     ):
-        raise DiscoveryError("GitHub's public contribution calendar was incomplete")
-    return days
+        raise DiscoveryError("GitHub GraphQL returned a stale or incomplete contribution calendar")
+    return ordered
 
 
-def streak_stats(days):
+def streak_stats(days, today):
     longest = run = 0
     for _, level in days:
         run = run + 1 if level else 0
         longest = max(run, longest)
-    recent = days if days[-1][1] else days[:-1]
+    recent = days[:-1] if days[-1] == (today, 0) else days
     current = 0
     for _, level in reversed(recent):
         if not level:
@@ -110,11 +134,8 @@ def snake_svg(days, theme):
 
 def update(client, today):
     owner = config("profile")["username"]
-    end = today.isoformat()
-    start = (today - timedelta(days=364)).isoformat()
-    payload, _ = client.request(f"https://github.com/users/{quote(owner, safe='')}/contributions?from={start}&to={end}")
-    days = public_days(payload.decode("utf-8"), today)
-    stats = streak_stats(days)
+    days = contribution_days(client, owner, today)
+    stats = streak_stats(days, today)
     assets = {f"assets/contribution-snake-{mode}.svg": snake_svg(days, mode) for mode in PALETTES}
     for svg in assets.values():
         ElementTree.fromstring(svg)
@@ -133,9 +154,9 @@ def update(client, today):
 
 def main():
     try:
-        # This is the publicly visible calendar. No credential is sent.
-        update(GitHub(), datetime.now(timezone.utc).date())
-    except (DiscoveryError, ValueError, KeyError, OSError) as error:
+        # The workflow uses a token scoped to the public profile repository.
+        update(GitHub(token=os.environ.get("GITHUB_TOKEN")), datetime.now(timezone.utc).date())
+    except (DiscoveryError, ValueError, KeyError, TypeError, AttributeError, OSError) as error:
         detail = str(error) if isinstance(error, DiscoveryError) else type(error).__name__
         raise SystemExit(f"Contribution update stopped: {detail}") from None
 

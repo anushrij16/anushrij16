@@ -27,7 +27,7 @@ class GitHub:
         self.transport = transport or build_opener(NoRedirect()).open
         self.sleep = sleep
 
-    def request(self, url, *, missing=()):
+    def request(self, url, *, missing=(), data=None):
         parts = urlsplit(url)
         if parts.scheme != "https" or parts.netloc not in {"api.github.com", "github.com"}:
             raise DiscoveryError("Unexpected GitHub request destination")
@@ -39,7 +39,11 @@ class GitHub:
             })
             if self.token:
                 headers["Authorization"] = f"Bearer {self.token}"
-        request = Request(url, headers=headers)
+        if data is not None:
+            if url != API + "/graphql":
+                raise DiscoveryError("Unexpected GitHub GraphQL destination")
+            headers["Content-Type"] = "application/json"
+        request = Request(url, data=data, headers=headers)
         for attempt in range(4):
             delay = 2 ** attempt
             try:

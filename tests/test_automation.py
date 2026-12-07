@@ -268,16 +268,33 @@ class LocalProfile(unittest.TestCase):
         self.assertEqual(set(evidence["repositories"][0]["technologies"]), {"OpenCV", "Python"})
 
     def test_contribution_workflow_output_and_linked_in(self):
+        # A deployed README may reference the project updater's existing badge.
+        badge = ROOT / "generated/detected-technologies.svg"
+        if badge.is_file():
+            local_badge = self.workspace / "generated" / badge.name
+            local_badge.parent.mkdir()
+            shutil.copyfile(badge, local_badge)
         today = date(2026, 12, 7)
-        cells = [
-            f'<td class="ContributionCalendar-day" data-date="{today - timedelta(days=364 - i)}" data-level="{int(i in (361, 362, 363))}"></td>'
-            for i in range(365)
-        ]
-        payload = "".join(cells).encode()
+        cells = []
+        for index in range(8):
+            active = index in (4, 5, 6)
+            cells.append({
+                "date": (today - timedelta(days=7 - index)).isoformat(),
+                "contributionCount": 2 if active else 0,
+                "contributionLevel": "FIRST_QUARTILE" if active else "NONE",
+            })
+        payload = {"data": {"user": {"login": OWNER, "contributionsCollection": {
+            "contributionCalendar": {"weeks": [{"contributionDays": cells[:4]}, {"contributionDays": cells[4:]}]}
+        }}}}
 
         def transport(request, timeout):
-            self.assertIsNone(request.get_header("Authorization"))
-            self.assertEqual(urlsplit(request.full_url).netloc, "github.com")
+            self.assertEqual(request.get_header("Authorization"), "Bearer fixture")
+            self.assertEqual(request.full_url, "https://api.github.com/graphql")
+            self.assertEqual(request.get_method(), "POST")
+            self.assertEqual(request.get_header("Content-type"), "application/json")
+            query = json.loads(request.data)
+            self.assertEqual(query["variables"], {"login": OWNER})
+            self.assertIn("contributionCalendar", query["query"])
             return Response(payload)
 
         with redirect_stdout(StringIO()):
@@ -290,8 +307,31 @@ class LocalProfile(unittest.TestCase):
         for mode in ("dark", "light"):
             element = ElementTree.parse(self.workspace / "assets" / f"contribution-snake-{mode}.svg")
             self.assertEqual(len(list(element.iter("{http://www.w3.org/2000/svg}animateTransform"))), 5)
-        with self.assertRaises(DiscoveryError):
-            update_contributions.public_days("empty fixture", today)
+        generated = [
+            self.readme, self.workspace / "generated/contributions.json",
+            *(self.workspace / f"assets/contribution-snake-{mode}.svg" for mode in ("dark", "light")),
+        ]
+        before = {path: path.read_bytes() for path in generated}
+        cells.pop(5)
+        payload["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"] = [
+            {"contributionDays": cells}
+        ]
+        client = GitHub(transport=transport, token="fixture")
+        with self.assertRaisesRegex(DiscoveryError, "stale or incomplete"):
+            update_contributions.update(client, today)
+
+        # GraphQL reports errors inside a successful HTTP response.
+        payload["errors"] = [{"message": "fixture only"}]
+        with self.assertRaisesRegex(DiscoveryError, "GraphQL returned an error"):
+            update_contributions.update(client, today)
+        self.assertEqual({path: path.read_bytes() for path in generated}, before)
+
+    def test_streak_does_not_skip_a_zero_day_yesterday(self):
+        today = date(2026, 12, 7)
+        days = [(today - timedelta(days=2), 1), (today - timedelta(days=1), 0)]
+        self.assertEqual(update_contributions.streak_stats(days, today)["currentStreakDays"], 0)
+        with self.assertRaisesRegex(DiscoveryError, "Set GITHUB_TOKEN"):
+            update_contributions.update(GitHub(), today)
 
 
 class ApiRetries(unittest.TestCase):
