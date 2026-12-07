@@ -111,7 +111,7 @@ def validate_profile(document, pending_assets=()):
     linkedin_contact = f"[LinkedIn]({PUBLIC_LINKEDIN})"
     if linkedin_badge not in document or linkedin_contact not in document:
         raise DiscoveryError("The existing LinkedIn badge or contact link is missing or changed")
-    expected_intro = {"assets/banner.svg", "assets/introduction.gif", "assets/linkedin.svg"}
+    expected_intro = {"assets/banner.svg", "assets/linkedin.svg"}
     images = set(re.findall(r'(?:src|srcset)="((?:assets|generated)/[^"]+)"', document))
     images.update(re.findall(r'!\[[^\]]*\]\(((?:assets|generated)/[^)]+)\)', document))
     if not expected_intro <= images:

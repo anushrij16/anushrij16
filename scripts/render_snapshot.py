@@ -202,10 +202,8 @@ def render(inventory, detected_badges=False, *, live=False):
     return {
         "header": (
             '<p align="center">\n'
-            '  <img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer">\n'
+            f'  <a href="{portfolio_url}"><img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer"></a>\n'
             '</p>\n<p align="center">\n'
-            '  <img src="assets/introduction.gif" width="480" alt="Hello, I’m Anushri J. I explore software, AI, and web and mobile development.">\n'
-            f'  <br>\n'
             f'  <a href="{portfolio_url}"><img src="assets/portfolio.svg" height="36" alt="Live Portfolio"></a>\n'
             f'  <a href="{linkedin}"><img src="assets/linkedin.svg" height="36" alt="Connect with Anushri J on LinkedIn"></a>\n'
             f'  <a href="mailto:{email}"><img src="assets/email.svg" height="36" alt="Email {email}"></a>\n'

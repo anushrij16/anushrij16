@@ -3,8 +3,6 @@
   <a href="https://anushrij16.github.io/"><img src="assets/banner.svg" width="960" alt="Anushri J, engineering student and aspiring software engineer"></a>
 </p>
 <p align="center">
-  <img src="assets/introduction.gif" width="480" alt="Hello, I’m Anushri J. I explore software, AI, and web and mobile development.">
-  <br><br>
   <a href="https://anushrij16.github.io/"><img src="assets/portfolio.svg" height="36" alt="Live Portfolio"></a>
   <a href="https://www.linkedin.com/in/anushri-j-549a64323/"><img src="assets/linkedin.svg" height="36" alt="Connect with Anushri J on LinkedIn"></a>
   <a href="mailto:anushj1626@gmail.com"><img src="assets/email.svg" height="36" alt="Email anushj1626@gmail.com"></a>
@@ -104,7 +102,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## Project Directory
 
 <!-- BEGIN: directory -->
-9 projects in the active directory.
+8 projects in the active directory.
 
 ### AI and automation
 
@@ -125,10 +123,6 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Front-end development
 
 - [Mausam Website](https://github.com/anushrij16/Mausam-Website) — TypeScript weather project candidate. Its relationship to MausamIQ is under review. · Android and mobile development
-
-### Programming and problem solving
-
-- [anushrij16.github.io](https://github.com/anushrij16/anushrij16.github.io) — Elegant Pastel Portfolio &amp; Engineering Resume - Anushri J
 
 ### Web applications
 
@@ -164,7 +158,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## GitHub Statistics
 
 <!-- BEGIN: statistics -->
-**10 public repositories** in the GitHub public inventory · **9** in the active project directory.
+**9 public repositories** in the GitHub public inventory · **8** in the active project directory.
 
 [View GitHub activity](https://github.com/anushrij16)
 <!-- END: statistics -->
@@ -176,13 +170,13 @@ Share of GitHub-reported language bytes across the active directory.
 
 | Language or file type | Share |
 | --- | ---: |
-| Kotlin | 36.5% |
-| TypeScript | 34.6% |
-| Python | 14.9% |
-| CSS | 6.7% |
-| HTML | 3.5% |
-| JavaScript | 2.1% |
-| PowerShell | 1.5% |
+| Kotlin | 38.5% |
+| TypeScript | 36.4% |
+| Python | 15.7% |
+| CSS | 5.2% |
+| HTML | 1.7% |
+| PowerShell | 1.6% |
+| JavaScript | 0.8% |
 | Java | 0.1% |
 | Dockerfile | <0.1% |
 <!-- END: languages -->
