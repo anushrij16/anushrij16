@@ -104,7 +104,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## Project Directory
 
 <!-- BEGIN: directory -->
-8 projects in the active directory.
+9 projects in the active directory.
 
 ### AI and automation
 
@@ -125,6 +125,10 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Front-end development
 
 - [Mausam Website](https://github.com/anushrij16/Mausam-Website) — TypeScript weather project candidate. Its relationship to MausamIQ is under review. · Android and mobile development
+
+### Programming and problem solving
+
+- [anushrij16.github.io](https://github.com/anushrij16/anushrij16.github.io) — Elegant Pastel Portfolio &amp; Engineering Resume - Anushri J
 
 ### Web applications
 
@@ -160,7 +164,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## GitHub Statistics
 
 <!-- BEGIN: statistics -->
-**9 public repositories** in the GitHub public inventory · **8** in the active project directory.
+**10 public repositories** in the GitHub public inventory · **9** in the active project directory.
 
 [View GitHub activity](https://github.com/anushrij16)
 <!-- END: statistics -->
@@ -172,13 +176,13 @@ Share of GitHub-reported language bytes across the active directory.
 
 | Language or file type | Share |
 | --- | ---: |
-| Kotlin | 38.5% |
-| TypeScript | 36.4% |
-| Python | 15.7% |
-| CSS | 5.2% |
-| HTML | 1.7% |
-| PowerShell | 1.6% |
-| JavaScript | 0.8% |
+| Kotlin | 36.5% |
+| TypeScript | 34.6% |
+| Python | 14.9% |
+| CSS | 6.7% |
+| HTML | 3.5% |
+| JavaScript | 2.1% |
+| PowerShell | 1.5% |
 | Java | 0.1% |
 | Dockerfile | <0.1% |
 <!-- END: languages -->

@@ -92,6 +92,55 @@
       }
     },
     {
+      "id": "1486807830",
+      "name": "anushrij16.github.io",
+      "aliases": [
+        "anushrij16.github.io"
+      ],
+      "url": "https://github.com/anushrij16/anushrij16.github.io",
+      "tree": "164e6fb54bc2b54cd7daa5d1daeff52aeda0884f",
+      "languages": [
+        {
+          "node": {
+            "name": "CSS"
+          },
+          "size": 22655
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 24175
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 16903
+        }
+      ],
+      "technologies": {
+        "CSS": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "styles.css"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "index.html"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "app.js"
+          }
+        ]
+      }
+    },
+    {
       "id": "1162224594",
       "name": "Autopilot-ai",
       "aliases": [
