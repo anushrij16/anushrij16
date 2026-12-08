@@ -174,12 +174,12 @@ Share of GitHub-reported language bytes across the active directory.
 
 | Language or file type | Share |
 | --- | ---: |
-| Kotlin | 36.5% |
-| TypeScript | 34.6% |
-| Python | 14.9% |
+| Kotlin | 36.4% |
+| TypeScript | 34.5% |
+| Python | 14.8% |
 | CSS | 6.7% |
 | HTML | 3.5% |
-| JavaScript | 2.1% |
+| JavaScript | 2.3% |
 | PowerShell | 1.5% |
 | Java | 0.1% |
 | Dockerfile | <0.1% |
