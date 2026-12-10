@@ -102,7 +102,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## Project Directory
 
 <!-- BEGIN: directory -->
-9 projects in the active directory.
+10 projects in the active directory.
 
 ### AI and automation
 
@@ -127,6 +127,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Programming and problem solving
 
 - [anushrij16.github.io](https://github.com/anushrij16/anushrij16.github.io) — Elegant Pastel Portfolio &amp; Engineering Resume - Anushri J
+- [System-Health-Monitor](https://github.com/anushrij16/System-Health-Monitor) — Description pending.
 
 ### Web applications
 
@@ -162,7 +163,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## GitHub Statistics
 
 <!-- BEGIN: statistics -->
-**10 public repositories** in the GitHub public inventory · **9** in the active project directory.
+**11 public repositories** in the GitHub public inventory · **10** in the active project directory.
 
 [View GitHub activity](https://github.com/anushrij16)
 <!-- END: statistics -->
@@ -176,7 +177,7 @@ Share of GitHub-reported language bytes across the active directory.
 | --- | ---: |
 | Kotlin | 36.4% |
 | TypeScript | 34.5% |
-| Python | 14.8% |
+| Python | 14.9% |
 | CSS | 6.7% |
 | HTML | 3.5% |
 | JavaScript | 2.3% |
