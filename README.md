@@ -15,7 +15,7 @@
 ## About Me
 
 <!-- BEGIN: about -->
-I'm an engineering student and aspiring software engineer. My public projects span mobile development, web applications, and experiments with AI.
+I'm an engineering student and aspiring software engineer. My public projects are mobile development, web applications, and experiments with AI.
 <!-- END: about -->
 
 <p align="center"><img src="assets/divider-pastel.svg" alt="" width="960"></p>
@@ -127,7 +127,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Programming and problem solving
 
 - [anushrij16.github.io](https://github.com/anushrij16/anushrij16.github.io) — Elegant Pastel Portfolio &amp; Engineering Resume - Anushri J
-- [System-Health-Monitor](https://github.com/anushrij16/System-Health-Monitor) — Description pending.
+- [System-Health-Monitor](https://github.com/anushrij16/System-Health-Monitor) —Checks the system health.
 
 ### Web applications
 
