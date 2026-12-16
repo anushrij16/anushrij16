@@ -127,7 +127,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Programming and problem solving
 
 - [anushrij16.github.io](https://github.com/anushrij16/anushrij16.github.io) — Elegant Pastel Portfolio &amp; Engineering Resume - Anushri J
-- [System-Health-Monitor](https://github.com/anushrij16/System-Health-Monitor) —Checks the system health.
+- [System-Health-Monitor](https://github.com/anushrij16/System-Health-Monitor) — Description pending.
 
 ### Web applications
 
