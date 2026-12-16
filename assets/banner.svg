@@ -101,7 +101,7 @@
   <!-- Pastel Metadata Pills -->
   <g transform="translate(52, 188)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600">
     <rect x="0" y="0" width="188" height="32" rx="16" fill="#f3ecfe" stroke="#cfc0f2" />
-    <text x="94" y="21" text-anchor="middle" fill="#4b3b75">B.E. ECE '28 · CGPA 8.46</text>
+    <text x="94" y="21" text-anchor="middle" fill="#4b3b75">B.E. ECE '28 · CGPA 8.52</text>
 
     <rect x="200" y="0" width="168" height="32" rx="16" fill="#eaf8f2" stroke="#b5e2cf" />
     <text x="284" y="21" text-anchor="middle" fill="#2c6653">Coimbatore, India</text>
