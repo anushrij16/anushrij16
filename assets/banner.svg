@@ -103,10 +103,7 @@
     <rect x="0" y="0" width="188" height="32" rx="16" fill="#f3ecfe" stroke="#cfc0f2" />
     <text x="94" y="21" text-anchor="middle" fill="#4b3b75">B.E. ECE '28 · CGPA 8.46</text>
 
-    <rect x="200" y="0" width="196" height="32" rx="16" fill="#fdf0f5" stroke="#efc2d4" />
-    <text x="298" y="21" text-anchor="middle" fill="#7c3a56">AI · Full-Stack · Mobile</text>
-
-    <rect x="408" y="0" width="168" height="32" rx="16" fill="#eaf8f2" stroke="#b5e2cf" />
-    <text x="492" y="21" text-anchor="middle" fill="#2c6653">Coimbatore, India</text>
+    <rect x="200" y="0" width="168" height="32" rx="16" fill="#eaf8f2" stroke="#b5e2cf" />
+    <text x="284" y="21" text-anchor="middle" fill="#2c6653">Coimbatore, India</text>
   </g>
 </svg>
