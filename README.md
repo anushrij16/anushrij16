@@ -25,7 +25,7 @@ I'm an engineering student and aspiring software engineer. My public projects ar
 <!-- BEGIN: education -->
 **B.E. Electronics and Communication Engineering** · Sri Shakthi Institute of Engineering and Technology, Coimbatore
 
-Expected graduation **2028** · CGPA **8.46** · Coimbatore, Tamil Nadu, India
+Expected graduation **2028** · CGPA **8.52** · Coimbatore, Tamil Nadu, India
 
 Software Engineering · Artificial Intelligence · Machine Learning · Agentic AI · Full-Stack Development · Front-End Development · Mobile Application Development · Data Analytics · Cloud and DevOps · IoT and Embedded Systems
 <!-- END: education -->
