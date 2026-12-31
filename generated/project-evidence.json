@@ -446,17 +446,6 @@
       }
     },
     {
-      "id": "1484724724",
-      "name": "DevPilot2-AI",
-      "aliases": [
-        "DevPilot2-AI"
-      ],
-      "url": "https://github.com/anushrij16/DevPilot2-AI",
-      "tree": null,
-      "languages": [],
-      "technologies": {}
-    },
-    {
       "id": "1214474255",
       "name": "EXPENSE-TRACKER",
       "aliases": [
@@ -857,6 +846,133 @@
           {
             "kind": "configuration",
             "path": "FINAL MOBILE APP/MausamIQ-Source-and-APK/app/build.gradle.kts"
+          }
+        ]
+      }
+    },
+    {
+      "id": "1519070969",
+      "name": "Nutritrack",
+      "aliases": [
+        "Nutritrack"
+      ],
+      "url": "https://github.com/anushrij16/Nutritrack",
+      "tree": "610fae4202e3bd0a90be36a61b34bbcd00be76a9",
+      "languages": [
+        {
+          "node": {
+            "name": "Dart"
+          },
+          "size": 288628
+        },
+        {
+          "node": {
+            "name": "HTML"
+          },
+          "size": 2193
+        },
+        {
+          "node": {
+            "name": "JavaScript"
+          },
+          "size": 14310
+        },
+        {
+          "node": {
+            "name": "Kotlin"
+          },
+          "size": 128
+        },
+        {
+          "node": {
+            "name": "Python"
+          },
+          "size": 29263
+        }
+      ],
+      "technologies": {
+        "Android": [
+          {
+            "kind": "configuration",
+            "path": "android/app/build.gradle.kts"
+          },
+          {
+            "kind": "configuration",
+            "path": "android/app/src/debug/AndroidManifest.xml"
+          },
+          {
+            "kind": "configuration",
+            "path": "android/app/src/main/AndroidManifest.xml"
+          },
+          {
+            "kind": "configuration",
+            "path": "android/app/src/profile/AndroidManifest.xml"
+          },
+          {
+            "kind": "configuration",
+            "path": "android/build.gradle.kts"
+          }
+        ],
+        "Dart": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "lib/ai/assistant_panel.dart"
+          }
+        ],
+        "FastAPI": [
+          {
+            "kind": "direct dependency",
+            "path": "backend/requirements.txt"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/gemini.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/local.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/main.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/test_api.py"
+          },
+          {
+            "kind": "source import",
+            "path": "backend/vision.py"
+          }
+        ],
+        "Flutter": [
+          {
+            "kind": "direct dependency",
+            "path": "pubspec.yaml"
+          }
+        ],
+        "HTML": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "web/index.html"
+          }
+        ],
+        "JavaScript": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "web/flutter_bootstrap.js"
+          }
+        ],
+        "Kotlin": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "android/app/build.gradle.kts"
+          }
+        ],
+        "Python": [
+          {
+            "kind": "GitHub language and tracked file",
+            "path": "backend/__init__.py"
           }
         ]
       }

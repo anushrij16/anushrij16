@@ -65,7 +65,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 
 **Back-end**
 
-- **FastAPI** · Autopilot-ai, DevPilot-AI
+- **FastAPI** · Autopilot-ai, DevPilot-AI, Nutritrack
 - **Flask** · EXPENSE-TRACKER
 
 **Cloud and DevOps**
@@ -76,10 +76,12 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 
 **Mobile**
 
+- **Flutter** · Nutritrack
 - **React Native** · Mausam-Website
 
 **Programming languages and file types**
 
+- **Dart** · Nutritrack
 - **PowerShell** · DevPilot-AI
 - **TypeScript** · DevPilot-AI, Mausam-Website, MausamIQ
 
@@ -102,7 +104,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## Project Directory
 
 <!-- BEGIN: directory -->
-10 projects in the active directory.
+11 projects in the active directory.
 
 ### AI and automation
 
@@ -119,6 +121,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ### Android and mobile development
 
 - [MausamIQ](https://github.com/anushrij16/MausamIQ) — Personalized weather prototype from Smart India Hackathon 2026 college-level participation. The repository contains Kotlin and TypeScript. · Academic and hackathon projects, Front-end development
+- [Nutritrack](https://github.com/anushrij16/Nutritrack) — Description pending. · Backend development
 
 ### Front-end development
 
@@ -163,7 +166,7 @@ Software Engineering · Artificial Intelligence · Machine Learning · Agentic A
 ## GitHub Statistics
 
 <!-- BEGIN: statistics -->
-**11 public repositories** in the GitHub public inventory · **10** in the active project directory.
+**11 public repositories** in the GitHub public inventory · **11** in the active project directory.
 
 [View GitHub activity](https://github.com/anushrij16)
 <!-- END: statistics -->
@@ -175,14 +178,15 @@ Share of GitHub-reported language bytes across the active directory.
 
 | Language or file type | Share |
 | --- | ---: |
-| Kotlin | 36.4% |
-| TypeScript | 34.5% |
-| Python | 14.9% |
-| CSS | 6.7% |
-| HTML | 3.5% |
-| JavaScript | 2.3% |
-| PowerShell | 1.5% |
-| Java | 0.1% |
+| Kotlin | 28.9% |
+| TypeScript | 27.3% |
+| Dart | 18.0% |
+| Python | 13.6% |
+| CSS | 5.3% |
+| HTML | 2.9% |
+| JavaScript | 2.7% |
+| PowerShell | 1.2% |
+| Java | <0.1% |
 | Dockerfile | <0.1% |
 <!-- END: languages -->
 
