@@ -193,7 +193,7 @@ Share of GitHub-reported language bytes across the active directory.
 ## Contribution Streak
 
 <!-- BEGIN: streak -->
-Current streak **1 days** · Longest in the calendar **3 days** · As of 2027-01-01.
+Current streak **0 days** · Longest in the calendar **3 days** · As of 2027-01-02.
 
 [View the contribution calendar](https://github.com/anushrij16#year-list-container).
 <!-- END: streak -->
